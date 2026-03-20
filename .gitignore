@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.venv/
+.venv_sec_page_index_2026/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+output/
+data/
